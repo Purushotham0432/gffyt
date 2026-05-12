@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Blog Page</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: white;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            text-align: center;
+            background: rgba(0,0,0,0.7);
+            padding: 10px;
+        }
+
+        
+        nav a {
+            color: yellow;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        main {
+            width: 60%;
+            margin: auto;
+        }
+
+        article {
+            background: rgba(0,0,0,0.6);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        img {
+            display: block;
+            margin: 10px auto;
+        }
+
+        aside {
+            background: rgba(255,255,255,0.2);
+            padding: 15px;
+            width: 25%;
+            position: absolute;
+            top: 200px;
+            right: 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: linear-gradient() rgba(0,0,0,0.8);
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* Layering using z-index */
+        .box1 {
+            position: absolute;
+            top: 120px;
+            left: 50px;
+            width: 120px;
+            height: 120px;
+            background: red;
+            z-index: 1;
+        }
+
+        .box2 {
+            position: absolute;
+            top: 150px;
+            left: 80px;
+            width: 120px;
+            height: 120px;
+            background: blue;
+            z-index: 2;
+        }
+
+        /* Image background box */
+        .image-box {
+            width: 200px;
+            height: 150px;
+            margin: 20px auto;
+            background-image: url('box-bg.jpg');
+            background-size: cover;
+            border: 2px solid white;
+        }
+    </style>
+</head>
+
+<body style="background-color: lightblue;">
+    
+
+<header id="home">
+    <h1>My Tech Blog</h1>
+    <p>Sharing knowledge about web development</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a> |
+    <a href="#posts">Posts</a> |
+    <a href="#about">About</a> |
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Background image element -->
+<div class="image-box"></div>
+
+<!-- Layered elements -->
+<div class="box1"></div>
+<div class="box2"></div>
+
+<hr>
+
+<main id="posts">
+    <article>
+        <h2>Introduction to HTML5</h2>
+        <p><strong>Author:</strong> purushotham</p>
+        <p><strong>Date:</strong> 23 March 2026</p>
+        <img src="C:\Users\purushotham\Desktop\1cd24cs201\web.jpg" alt="HTML5 Image" width="300">
+        <p>Web development is constantly evolving, and staying updated can be a challenge.</p>
+    </article>
+
+    <article>
+        <h2>Understanding CSS Layouts</h2>
+        <p><strong>Author:</strong> prashanth</p>    
+        <p><strong>Date:</strong> 24 March 2026</p>
+        <img src="C:\Users\purushotham\Desktop\1cd24cs201\cs.jpg" alt="CSS Image" width="300">
+        <p>CSS is used to style and layout web pages.</p>
+    </article>
+</main>
+
+<aside id="about">
+    <h3>About This Blog</h3>
+    <p>This blog shares tutorials on web development.</p>
+</aside>
+
+<footer id="contact">
+    <h3>Contact</h3>
+    <p>Email: purushotham@gmail.com</p>
+
+    <!-- Inline CSS (custom cursor) -->
+    <p style="cursor: url('cursor.png'), auto;">
+        Hover here to see custom cursor
+    </p>
+
+    <p>&copy; 2026 My Tech Blog</p>
+</footer>
+
+</body>
+</html>
+
+
+
